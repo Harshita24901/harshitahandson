@@ -7,6 +7,17 @@ pipeline {
     }
 
     stages{
+       stage('Test'){
+          steps{
+                checkout scm
+                echo "Owner: ${params.OWNER}"
+                echo "Application Port: ${params.APP_PORT}"
+                sh '''
+                pwd
+                ls -la
+                '''
+    }
+    }
         stage('Checkout'){
             steps {
                 checkout scm
@@ -19,5 +30,6 @@ pipeline {
           
             }
         }
+    
     }
 }
