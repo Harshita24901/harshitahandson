@@ -9,8 +9,9 @@ pipeline {
     stages{
         stage('Checkout'){
             steps {
-                sh '''
                 checkout scm
+                sh '''
+                
                 echo "Owner: ${params.OWNER}"
                 echo "Application Port: ${params.APP_PORT}"
                 sh 'pwd'
