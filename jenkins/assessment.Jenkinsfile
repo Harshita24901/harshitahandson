@@ -6,7 +6,7 @@ pipeline {
         string(name: 'APP_PORT',defaultValue: '')
     }
 
-    stage {
+    stages{
         stage('Checkout'){
             steps {
                 sh '''
