@@ -9,13 +9,14 @@ pipeline {
     stage {
         stage('Checkout'){
             steps {
-                sh '''
-                checkout scm
+            checkout scm
                 echo "Owner: ${params.OWNER}"
                 echo "Application Port: ${params.APP_PORT}"
+                
+                
                 sh 'pwd'
                 sh 'ls -la'
-                '''
+        
             }
         }
     }
